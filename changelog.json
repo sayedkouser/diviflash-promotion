@@ -1,11 +1,25 @@
 {
-  "version": "Version 5.8.1",
-  "date": "Tuesday November 10, 2026",
+  "version": "Version 5.9.0",
+  "date": "Tuesday November 24, 2026",
+  "Introduced": [
+    "Introduced: Click to Copy Module.",
+    "Introduced: Glassmorphism Extension.",
+    "Introduced: Global Badge Extension.",
+    "Introduced: Social Login Extension.",
+    "Introduced: Analytics Extension."
+  ],
+  "Improved": [
+    "Improved: Per-Module CSS — Load only the CSS for the DiviFlash modules used on each page."
+  ],
   "Fixed": [
-    "Fixed: MCP — Module catalogue was empty and knowledge files were corrupted in the Webstore and WPRio builds. The knowledge files now ship intact, so the full module list is available again.",
-    "Fixed: MCP — create-posts now enforces the selected post type's own permissions. Pages and internal types are refused, publishing needs that type's publish permission, and terms need assign-terms permission.",
-    "Fixed: Layout Importer — Only Theme Builder layout types can be imported, and the importing user must be allowed to create them.",
-    "Fixed: Popup CSV Import — A row can only publish if the user is allowed to publish popups; otherwise it is saved as a draft.",
-    "Fixed: Divi 5 Migration — Legacy Divi 4 shortcodes are now converted during migration, so the Backwards Compatibility Mode notice no longer appears."
+    "Fixed: Carousel Modules — Swiper conflict with DiviGear.",
+    "Fixed: Hover Box — Title not showing on the front end.",
+    "Fixed: Divi 5.17+ Icon Manager — Uploaded custom icon fonts and SVG icons now show in all DiviFlash modules, on the front end and in the Visual Builder.",
+    "Fixed: Advanced Heading, Social Share and Product Grid/Carousel — Font Awesome icons showing as boxes.",
+    "Fixed: Text Highlighter — Animation error in very short browser windows.",
+    "Fixed: Product Grid — Add to Cart loading state.",
+    "Fixed: Cookie Consent — Banner losing its design and position on WooCommerce shop and product pages.",
+    "Fixed: CPT Modules — Categories not translated with WPML.",
+    "Fixed: DiviFlash Buttons — Links not translated with WPML."
   ]
 }
