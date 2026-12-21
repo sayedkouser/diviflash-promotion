@@ -1,25 +1,31 @@
 {
-  "version": "Version 5.9.0",
-  "date": "Tuesday November 24, 2026",
-  "Introduced": [
-    "Introduced: Click to Copy Module.",
-    "Introduced: Glassmorphism Extension.",
-    "Introduced: Global Badge Extension.",
-    "Introduced: Social Login Extension.",
-    "Introduced: Analytics Extension."
-  ],
-  "Improved": [
-    "Improved: Per-Module CSS — Load only the CSS for the DiviFlash modules used on each page."
+  "version": "Version 5.9.1",
+  "date": "Monday December 21, 2026",
+  "Added": [
+    "Added: Cookie Consent — Banner texts and cookie categories can now be translated with WPML."
   ],
   "Fixed": [
-    "Fixed: Carousel Modules — Swiper conflict with DiviGear.",
-    "Fixed: Hover Box — Title not showing on the front end.",
-    "Fixed: Divi 5.17+ Icon Manager — Uploaded custom icon fonts and SVG icons now show in all DiviFlash modules, on the front end and in the Visual Builder.",
-    "Fixed: Advanced Heading, Social Share and Product Grid/Carousel — Font Awesome icons showing as boxes.",
-    "Fixed: Text Highlighter — Animation error in very short browser windows.",
-    "Fixed: Product Grid — Add to Cart loading state.",
-    "Fixed: Cookie Consent — Banner losing its design and position on WooCommerce shop and product pages.",
-    "Fixed: CPT Modules — Categories not translated with WPML.",
-    "Fixed: DiviFlash Buttons — Links not translated with WPML."
+    "Fixed: Post Grid — Fatal error when an item used a Font Awesome icon, which also broke the Yoast SEO sitemap.",
+    "Fixed: Post Grid, Post Carousel and Post List — A broken item no longer stops the whole page from loading.",
+    "Fixed: Advanced Data Table — Fatal error on CSV tables on some servers.",
+    "Fixed: Table — Warnings caused by Table Row.",
+    "Fixed: Justified Gallery — Broken layout (tiny, misplaced images) when an image optimization plugin such as Imagify is active.",
+    "Fixed: Click to Copy — Tooltip not showing when using Field with Button.",
+    "Fixed: Product Grid — Add to Cart button text color was overridden by the site's link color.",
+    "Fixed: Product Grid — View Cart icon had no space from the text; it now follows the Space Between Text and Icon setting.",
+    "Fixed: Product Carousel — Tablet items per row and item spacing on tablet and phone.",
+    "Fixed: Product Carousel — PHP warning “Attempt to read property customCssFields on null” on pages that use a Product Carousel without a Product Grid.",
+    "Fixed: Cookie Consent — Banner design could not be saved in the Visual Builder.",
+    "Fixed: Cookie Consent — Banner design affecting other elements on the page.",
+    "Fixed: Global Badge — Conflict issues with post modules resolved.",
+    "Fixed: Advanced Menu — Error on pages where the WooCommerce cart is not loaded.",
+    "Fixed: Advanced Menu — Linked groups and interactions not working in the mobile menu.",
+    "Fixed: Advanced Gallery — Space Between setting pushed the whole gallery to the right.",
+    "Fixed: Advanced Blurb — The first Advanced Blurb on a page ignored most of its design settings (width, spacing, content text, button).",
+    "Fixed: Presets — Settings saved in a module preset (for example Advanced Blurb Content Width) were overridden by the module default on the frontend, so the page did not match the builder.",
+    "Fixed: Advanced Button — Icon hover styles now apply when hovering anywhere on the button, not only over the icon.",
+    "Fixed: Visual Builder — In modules with tabbed settings (for example the Hover tabs of Advanced Button), choosing an effect did not show its related settings.",
+    "Fixed: Compatibility — PHP warnings and deprecation notices (visible with WP_DEBUG on PHP 8) when Advanced Tab, Social Share, Table, Pricing Table, Animated Heading, Image Reveal, Instagram Gallery or Justified Gallery had empty settings.",
+    "Fixed: MCP — WooCommerce 11.4 and later showed a notice that the MCP Adapter loaded by DiviFlash was outdated. DiviFlash now includes MCP Adapter 0.7.4."
   ]
 }
